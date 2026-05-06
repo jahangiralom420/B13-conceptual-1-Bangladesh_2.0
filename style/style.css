@@ -1,0 +1,151 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #f5f5f5;
+}
+
+.container{
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* .bd2{
+    background-color: blue;
+} */
+
+header{
+    background-color: rgb(198, 228, 214, 1);
+}
+.my-btn {
+    border-radius: 8px;
+    padding: 8px;
+    font-weight: 600;
+    border: 1px solid #006a50;
+    color: #006a50;
+}
+
+.my-btn-2 {
+    border-radius: 8px;
+    font-weight: 600;
+    background: rgba(0, 106, 80, 1);
+    color:white;
+    padding: 12px 25px;
+    max-width: max-content;
+}
+nav{
+    display: flex;
+    background-color: rgb(198, 228, 214, 1);
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    
+}
+
+.hero-parent{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    /* background: rgb(198, 228, 214, 1); */
+    background-image: linear-gradient(
+        180deg,
+        rgb(42,42, 42, 0.5), 
+        rgb(236, 29, 29, 0.8)),
+        url(https://images.unsplash.com/photo-1776675456831-95ccdaa8c907?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-position: center;
+    border-radius: 10px;
+    align-items: center;
+    padding: 10px 15px;
+    margin: 20px auto;
+}
+
+.hero-parent h2{
+    color: rgba(14, 14, 14, 0.5);
+    font-size:24px ;
+    font-weight: 500;
+}
+
+.hero-parent p{
+    font-weight:700 ;
+    font-size: 56px;
+    color:rgba(14, 14, 14, 1);
+    margin: 20px 0;
+}
+.pillars-of-bangladesh-parent{
+        margin: 50px auto;
+}
+.pillar-section-title{
+    font-weight: 700;
+    font-size:38px ;
+    margin-bottom: 23px;
+}
+.pillar-card-parent{
+    display: flex;
+    gap: 15px;
+}
+.pillar-card{
+       background-color: white;
+       border-radius: 12px;
+       padding: 10px;
+       border: 1px solid rgba(14, 14, 14, 0.15);
+       display: flex;
+       flex-direction: column;
+       gap: 15px;
+}
+.pillar-card img{
+       width: 50px;
+       height: 50px;
+}
+
+.pillar-card p{
+    color: rgba(14, 14, 14, 0.7);
+}
+.recent-news-header{
+    margin-bottom: 15px;
+}
+
+.recent-news-section h2{
+        font-weight:  800 ;
+        font-size:40px ;
+        color: rgba(14, 14, 14, 1);
+        margin-bottom: 8px;
+}
+
+.recent-news-section p{
+        color: rgba(14, 14, 14, 0.7);
+}
+
+.recent-news-card{
+    display:flex;
+    gap: 25px;
+    align-items: center;
+    
+    background-color: white;
+    border-radius: 10px;
+    padding: 50px;
+    flex-direction: row;
+    margin-bottom: 22px;
+}
+.recent-news-card:nth-child(2) {
+    flex-direction: row-reverse;
+}
+.recent-news-card .satelite-img{
+          border-radius: 15px;
+          width: 100%px;
+          height: 306px;
+}
+
+.recent-news-info-parent{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.recent-news-info-parent .al-jazeera{
+         width: 134px;
+         height: 40px;
+}
+
+
